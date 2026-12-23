@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>つくるラボ | こどもプログラミング教室</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@100;300;400;500;700;800;900&family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <header class="l-header">
+    <div class="l-header__inner l-container l-container--wide">
+      <h1 class="l-header__logo">
+        <img src="./images/logo.svg" alt="こどもプログラミング教室 つくるラボ" width="160" height="68">
+      </h1>
+      <nav class="p-nav" id="nav-menu">
+        <ul>
+          <li><a href="#features">教室について</a></li>
+          <li><a href="#courses">コース・料金</a></li>
+          <li><a href="#flow">体験の流れ</a></li>
+          <li><a href="#news">お知らせ</a></li>
+          <li><a href="#" class="c-btn c-btn--primary p-nav__cta">無料体験</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="c-menu-btn" aria-expanded="false" aria-controls="nav-menu" id="menu-btn">
+        <span class="c-menu-btn__line">
+          <span class="u-visually-hidden">メニュー</span>
+        </span>
+      </button>
+    </div>
+  </header>
+  <main class="main">
+    <section class="p-hero">
+      <div class="p-hero__content">
+        <div class="p-hero__text-group">
+          <h2 class="p-hero__copy">
+            <span>すきを、</span><span>かたちに。</span>
+          </h2>
+          <p class="p-hero__lead">ロボットやゲームづくりを通して、考える力とつくる楽しさを育てる小さなプログラミング教室です。</p>
+        </div>
+        <a href="#" class="c-btn c-btn--primary c-btn--lg">無料体験に申し込む</a>
+      </div>
+      <img src="./images/hero-img.png" srcset="./images/hero-img@2x.png 2x" alt="" class="p-hero__img">
+    </section>
+    <section class="l-section l-section--base p-features" id="features">
+      <div class="l-container">
+        <h2 class="c-section-title" data-title-en="features">
+          つくるラボの3つの特徴
+        </h2>
+        <div class="l-section__body">
+          <ul class="p-features__list">
+            <li class="c-card c-card--numbered c-card--blue">
+              <img src="./images/feature-img-01.png" srcset="./images/feature-img-01@2x.png 2x" alt="" width="363"
+                height="274">
+              <h3 class="c-card__title u-tac">少人数制</h3>
+              <p class="c-card__text">1クラス6人まで。ひとりひとりのペースに合わせて講師がていねいにサポートします。</p>
+            </li>
+            <li class="c-card c-card--numbered c-card--red">
+              <img src="./images/feature-img-02.png" srcset="./images/feature-img-02@2x.png 2x" alt="" width="364"
+                height="240">
+              <h3 class="c-card__title u-tac">作品発表会</h3>
+              <p class="c-card__text">年2回の発表会で、自分でつくった作品をみんなの前でプレゼンテーションします。</p>
+            </li>
+            <li class="c-card c-card--numbered c-card--yellow">
+              <img src="./images/feature-img-03.png" srcset="./images/feature-img-03@2x.png 2x" alt="" width="363"
+                height="267">
+              <h3 class="c-card__title u-tac">通いやすさ</h3>
+              <p class="c-card__text">駅から徒歩3分。入退室はメールでお知らせするので保護者の方も安心です。</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="l-section p-courses" id="courses">
+      <div class="l-container">
+        <h2 class="c-section-title" data-title-en="courses">
+          学年に合わせた3つのコース
+        </h2>
+        <div class="l-section__body">
+          <ul class="p-courses__list">
+            <li class="c-card c-card--labeled c-card--yellow" data-card-label="Beginner">
+              <div class="c-card__body">
+                <h3 class="c-card__title">はじめてコース</h3>
+                <p class="c-tag c-tag--blue-light p-courses__tag">小学1～2年生</p>
+                <p class="c-card__text">タブレットでブロックを並べて、絵本やアニメーションを作ります。</p>
+                <p class="p-courses__price">月謝<span class="p-courses__price-num">8,800円</span>（税込・月3回）</p>
+              </div>
+            </li>
+            <li class="c-card c-card--labeled c-card--red" data-card-label="Game Creator">
+              <div class="c-card__body">
+                <h3 class="c-card__title">ゲームクリエイターコース</h3>
+                <p class="c-tag c-tag--blue-light p-courses__tag">小学3～6年生</p>
+                <p class="c-card__text">オリジナルゲームを企画・制作。発表会でみんなに遊んでもらいます。</p>
+                <p class="p-courses__price">月謝<span class="p-courses__price-num">11,000円</span>（税込・月3回）</p>
+              </div>
+            </li>
+            <li class="c-card c-card--labeled c-card--blue" data-card-label="Robot">
+              <div class="c-card__body">
+                <h3 class="c-card__title">ロボットコース</h3>
+                <p class="c-tag c-tag--blue-light p-courses__tag">小学4～6年生</p>
+                <p class="c-card__text">センサーやモーターを使って、自分で考えて動くロボットをつくります。</p>
+                <p class="p-courses__price">月謝<span class="p-courses__price-num">13,200円</span>（税込・月3回）</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="l-section l-section--blue p-flow" id="flow">
+      <div class="l-container">
+
+        <h2 class="c-section-title" data-title-en="flow">
+          無料体験までの流れ
+        </h2>
+        <div class="l-section__body">
+          <ol class="p-flow__list">
+            <li class="p-flow__item">
+              <h3 class="p-flow__title">
+                <span class="p-flow__step">Step <span class="p-flow__step-num">1</span></span>
+                Webでお申込み
+              </h3>
+              <p class="p-flow__text">フォームから希望日を選びます</p>
+            </li>
+            <li class="p-flow__item">
+              <h3 class="p-flow__title">
+                <span class="p-flow__step">Step <span class="p-flow__step-num">2</span></span>
+                無料体験レッスン
+              </h3>
+              <p class="p-flow__text">60分、実際につくってみます</p>
+            </li>
+            <li class="p-flow__item">
+              <h3 class="p-flow__title">
+                <span class="p-flow__step">Step <span class="p-flow__step-num">3</span></span>
+                面談・ご説明
+              </h3>
+              <p class="p-flow__text">コースや料金をご案内します</p>
+            </li>
+            <li class="p-flow__item">
+              <h3 class="p-flow__title">
+                <span class="p-flow__step">Step <span class="p-flow__step-num">4</span></span>
+                ご入会
+              </h3>
+              <p class="p-flow__text">次の月からレッスン開始！</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <section class="l-section l-section--base p-cta" id="cta">
+      <div class="p-cta__inner l-container">
+        <div class="p-cta__content">
+          <div class="p-cta__text-group">
+            <h2 class="p-cta__title">
+              まずは60分、<br><em>無料</em>で作ってみませんか？
+            </h2>
+            <p class="p-cta__text">体験は60分。お子さまの「すき」を、無料体験で見つけませんか？</p>
+          </div>
+          <div class="p-cta__btn-wrap">
+            <a href="#" class="c-btn c-btn--primary c-btn--lg c-btn--arrow">無料体験に申し込む</a>
+          </div>
+        </div>
+        <div class="p-cta__img-wrap">
+          <img src="./images/cta-img.png" srcset="./images/cta-img@2x.png 2x" alt="" width="364" height="240">
+        </div>
+      </div>
+    </section>
+    <section class="l-section p-news" id="news">
+      <div class="l-container">
+        <h2 class="c-section-title" data-title-en="news">
+          おしらせ
+        </h2>
+        <div class="l-section__body">
+          <ul class="p-news__list">
+            <li class="p-news__item">
+              <div class="p-news__meta">
+                <time class="p-news__date" datetime="2026-12-01">2026.12.01</time>
+                <span class="c-tag c-tag--red p-news__tag">イベント</span>
+              </div>
+              <p class="p-news__title"><a href="#">冬休みロボット教室（全3回）の参加者を募集しています</a></p>
+            </li>
+            <li class="p-news__item">
+              <div class="p-news__meta">
+                <time class="p-news__date" datetime="2026-11-20">2026.11.20</time>
+                <span class="c-tag c-tag--blue p-news__tag">お知らせ</span>
+              </div>
+              <p class="p-news__title"><a href="#">年末年始休業のお知らせ</a></p>
+            </li>
+            <li class="p-news__item">
+              <div class="p-news__meta">
+                <time class="p-news__date" datetime="2026-11-03">2026.11.03</time>
+                <span class="c-tag c-tag--yellow p-news__tag">レポート</span>
+              </div>
+              <p class="p-news__title"><a href="#">秋の作品発表会を開催しました</a></p>
+            </li>
+          </ul>
+          <p class="p-news__btn-wrap"><a href="#" class="c-btn c-btn--secondary c-btn--arrow">お知らせ一覧へ</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="l-footer">
+    <small class="u-uppercase">&copy; 2026 tsukuru lab</small>
+  </footer>
+  <script src="./js/drawer.js"></script>
+</body>
+
+</html>
